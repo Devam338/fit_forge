@@ -12,7 +12,7 @@ export function WeeklyCaloriesChart({ data }: { data: { day: string; consumed: n
           <Tooltip />
           <Legend />
           <Bar dataKey="consumed" fill="#34c97b" radius={[7,7,3,3]} /> 
-          <Bar dataKey="burned" fill="#f97316" radius={[7,7,3,2]} /> 
+          <Bar dataKey="burned" fill="#f97316" radius={[7,7,3,3]} /> 
         </BarChart>
       </ResponsiveContainer>
     </div> 
